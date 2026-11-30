@@ -1,0 +1,9 @@
+data/plays.csv
+data/plays-old-*.csv
+__pycache__/
+*.pyc
+shots/
+video/
+.venv/
+.streamlit/secrets.toml
+snapshot*.csv

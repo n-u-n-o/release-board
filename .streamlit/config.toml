@@ -1,0 +1,52 @@
+# Release Board: visual theme (Nuno). Fonts are served from ./static so the app
+# looks the same on Streamlit Cloud and offline in class.
+
+[server]
+enableStaticServing = true
+showEmailPrompt = false             # skip Streamlit's first-run email question in the terminal
+
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = false
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#0E1A2B"            # night ink: buttons, selected states
+backgroundColor = "#F4F6F9"         # fog page
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0E1A2B"
+linkColor = "#1B64BE"
+borderColor = "#D5DDE6"
+baseRadius = "12px"
+buttonRadius = "12px"
+font = "Inter, system-ui, -apple-system, 'Segoe UI', sans-serif"
+headingFont = "Inter, system-ui, -apple-system, 'Segoe UI', sans-serif"
+codeFont = "'IBM Plex Mono', ui-monospace, monospace"
+baseFontSize = 16
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/fonts/Inter-Variable-latin.woff2"
+weight = "100 900"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "IBM Plex Mono"
+url = "app/static/fonts/IBMPlexMono-400-latin.woff2"
+weight = "400"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "IBM Plex Mono"
+url = "app/static/fonts/IBMPlexMono-500-latin.woff2"
+weight = "500"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "IBM Plex Mono"
+url = "app/static/fonts/IBMPlexMono-600-latin.woff2"
+weight = "600"
+style = "normal"
