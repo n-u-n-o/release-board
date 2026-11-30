@@ -128,8 +128,9 @@ charts script plots plays by channel.
 ## Privacy choices built into the UI
 
 * Nothing is written until the final submit, so a player can quit at any time.
-* Stored: answers, language, channel tag, finish time to the minute, and seconds taken. No names,
-  emails, IPs, cookies or user-agent strings.
+* Stored: answers, the guessed group, language, channel tag, finish time to the minute, and
+  seconds taken (the consent text lists the same). No names, emails, IPs, cookies or user-agent
+  strings.
 * A group's answers only appear on the end screen once that group has ≥ 5 plays.
 * One submission per browser session.
 

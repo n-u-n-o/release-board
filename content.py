@@ -98,14 +98,14 @@ LANDING = {
     "consent": {
         "en": [
             "This is a student project for the course Artificial Intelligence and Society.",
-            "We store only your answers, your language and the minute you finished. No names, emails or IP addresses.",
+            "We store your answers, the group the quiz gave you, your language, which link you came from, the minute you finished and how long you took. No names, emails or IP addresses.",
             "Answers are shown only as anonymous totals in our class presentation and blog post, and are deleted when the course ends.",
             "Nothing is saved until you press the last button, so you can stop at any time.",
             "A short quiz guesses which stakeholder perspective your views are closest to. It is a simple automated rule and can be wrong; that is part of what we study.",
         ],
         "pt": [
             "Este é um projeto de estudantes da unidade curricular Inteligência Artificial e Sociedade.",
-            "Guardamos apenas as tuas respostas, o idioma e o minuto em que terminaste. Nada de nomes, emails ou endereços IP.",
+            "Guardamos as tuas respostas, o grupo que o questionário te atribuiu, o idioma, a ligação por onde chegaste, o minuto em que terminaste e quanto tempo demoraste. Nada de nomes, emails ou endereços IP.",
             "As respostas só aparecem como totais anónimos na apresentação e no blogue da cadeira, e são apagadas quando a cadeira terminar.",
             "Nada é guardado até carregares no último botão, por isso podes desistir a qualquer momento.",
             "Um pequeno questionário adivinha de que perspetiva estão mais próximas as tuas opiniões. É uma regra automática simples e pode enganar-se; isso faz parte do que estudamos.",
