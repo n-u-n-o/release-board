@@ -20,7 +20,7 @@ Rules that keep the data comparable:
 """
 
 APP_VERSION = "0.10-ui-prototype"
-FACTS_CHECKED = "2026-11-26"  # put the date of the last recheck here
+FACTS_CHECKED = "2026-12-06"  # put the date of the last recheck here
 LANGS = ["en", "pt"]          # set to ["en"] to ship English only
 
 # --------------------------------------------------------------------------------------
@@ -323,11 +323,11 @@ ROUNDS = [
             {
                 "type": "regulator",
                 "event": "2024-06-28",
-                "title": {"en": "An update, the day after a fatal-crash report",
-                          "pt": "Uma atualização, no dia a seguir a um relatório de acidente mortal"},
+                "title": {"en": "A fatal crash, a late report, then an update",
+                          "pt": "Um acidente mortal, um relatório tardio e depois uma atualização"},
                 "body": {
-                    "en": "On 28 June 2024, the day after Tesla filed its report on a fatal November 2023 crash, it began developing an update to degradation detection. NHTSA says it does not know when the update was deployed or which cars have it.",
-                    "pt": "A 28 de junho de 2024, no dia seguinte a entregar o relatório de um acidente mortal de novembro de 2023, a Tesla começou a desenvolver uma atualização à deteção de degradação. A NHTSA diz não saber quando foi instalada nem que carros a têm.",
+                    "en": "A fatal crash happened on 28 November 2023. Tesla filed its crash report with NHTSA on 27 June 2024, and began developing an update to degradation detection on 28 June 2024. NHTSA says it does not know when the update was deployed or which cars have it.",
+                    "pt": "Um acidente mortal aconteceu a 28 de novembro de 2023. A Tesla entregou o relatório à NHTSA a 27 de junho de 2024 e começou a desenvolver uma atualização à deteção de degradação a 28 de junho de 2024. A NHTSA diz não saber quando foi instalada nem que carros a têm.",
                 },
                 "note": {"en": "Timing only: no causal link is implied.",
                          "pt": "Só a coincidência de datas: não se sugere relação causal."},
@@ -377,8 +377,8 @@ ROUNDS = [
                               "pt": "Uma auditoria a quantos dados de nevoeiro e encandeamento usou no treino"},
         },
         "what_happened": {
-            "en": "March 2026: NHTSA upgraded the probe to an Engineering Analysis (EA26002) covering about 3.2 million vehicles and nine crashes, one of them fatal. Tesla's own analysis said its update “may have affected 3 of the 9”. In July 2026 NHTSA asked Tesla about an internal document titled “Radar Saves Us”.",
-            "pt": "Março de 2026: a NHTSA passou a investigação a Análise de Engenharia (EA26002), com cerca de 3,2 milhões de veículos e nove acidentes, um deles mortal. A própria análise da Tesla diz que a atualização pode ter afetado 3 dos 9 acidentes. Em julho de 2026 a NHTSA questionou a Tesla sobre um documento interno intitulado “Radar Saves Us”.",
+            "en": "March 2026: NHTSA upgraded the probe to an Engineering Analysis (EA26002) covering about 3.2 million vehicles and nine crashes, one of them fatal. Tesla's own analysis said its update “may have affected 3 of the 9”. In July 2026 NHTSA asked Tesla about an internal document titled “Radar Saves Us”; only its title is public.",
+            "pt": "Março de 2026: a NHTSA passou a investigação a Análise de Engenharia (EA26002), com cerca de 3,2 milhões de veículos e nove acidentes, um deles mortal. A própria análise da Tesla diz que a atualização pode ter afetado 3 dos 9 acidentes. Em julho de 2026 a NHTSA questionou a Tesla sobre um documento interno intitulado “Radar Saves Us”; só o título é público.",
         },
     },
     {
@@ -456,8 +456,8 @@ ROUNDS = [
                                   "pt": "Formação obrigatória antes da primeira utilização"},
         },
         "what_happened": {
-            "en": "November 2026: in Europe the system's on-screen name became “Tesla Assisted Driving”. The Dutch regulator stressed that the new name does not change how it works: the driver remains responsible.",
-            "pt": "Novembro de 2026: na Europa, o nome no ecrã passou a ser “Tesla Assisted Driving”. O regulador neerlandês sublinhou que o novo nome não muda o funcionamento: a responsabilidade continua a ser do condutor.",
+            "en": "Autumn 2026: Tesla announced on 9 October that the system would be called “Tesla Assisted Driving” in Europe, and the RDW approved the new name on 3 November. The Dutch regulator stressed that the new name does not change how it works: the driver remains responsible.",
+            "pt": "Outono de 2026: a 9 de outubro a Tesla anunciou que o sistema passaria a chamar-se “Tesla Assisted Driving” na Europa, e o RDW aprovou o novo nome a 3 de novembro. O regulador neerlandês sublinhou que o novo nome não muda o funcionamento: a responsabilidade continua a ser do condutor.",
         },
     },
     {
@@ -498,11 +498,11 @@ ROUNDS = [
                 "event": {"en": "Sep–Nov 2026", "pt": "set.–nov. 2026"},
                 "title": {"en": "Europe split, Portugal waiting", "pt": "Europa dividida, Portugal à espera"},
                 "body": {
-                    "en": "12 European countries now allow it, and an EU committee meets on 15 December 2026 to consider EU-wide approval. In September, Portugal's government reportedly declined to recognise the Dutch approval, citing the IMT; in October the IMT said it held no document with that assessment.",
-                    "pt": "12 países europeus já o permitem, e um comité da UE reúne a 15 de dezembro de 2026 para analisar a aprovação em toda a UE. Em setembro, o Governo português terá recusado reconhecer a aprovação neerlandesa, invocando o IMT; em outubro, o IMT disse não ter nenhum documento com essa avaliação.",
+                    "en": "By 20 November 2026 it was allowed in 12 EU countries: the Netherlands plus 11 that recognised its approval. An EU committee meets on 15 December 2026, with a possible vote on EU-wide approval. In September, Portugal's government reportedly declined to recognise the Dutch approval, citing the IMT; in October the IMT said it held no document with that assessment.",
+                    "pt": "A 20 de novembro de 2026 era permitido em 12 países da UE: os Países Baixos e mais 11 que reconheceram a aprovação. Um comité da UE reúne a 15 de dezembro de 2026, com possível votação da aprovação para toda a UE. Em setembro, o Governo português terá recusado reconhecer a aprovação neerlandesa, invocando o IMT; em outubro, o IMT disse não ter nenhum documento com essa avaliação.",
                 },
-                "source": {"en": "Electrek / Reuters (25 Nov 2026); Long Range, EVmag (Sep–Oct 2026)",
-                           "pt": "Electrek / Reuters (25 nov. 2026); Long Range, EVmag (set.–out. 2026)"},
+                "source": {"en": "Electrek (20 Nov 2026); Electrek / Reuters (25 Nov 2026); Long Range, EVmag (Sep–Oct 2026)",
+                           "pt": "Electrek (20 nov. 2026); Electrek / Reuters (25 nov. 2026); Long Range, EVmag (set.–out. 2026)"},
                 "date": None,
                 "url": "https://electrek.co/2026/11/25/eu-delays-tesla-fsd-vote-december-15-tcmv/",
             },
