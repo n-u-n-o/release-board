@@ -20,7 +20,7 @@ pieces are placeholders that their owners replace without touching the UI:
 | Evidence cards, round texts, per-group framing | `content.py` | André (+ José R1, Diogo R3) | Draft, facts checked 26 Nov 2026 against primary sources |
 | Consent / GDPR text | `content.py` → `LANDING["consent"]` | Diogo | Draft |
 | Background questions (a1–a5) and statements (b1–b10) | `content.py` → `BACKGROUND`, `PROFILE` | Gustavo | Draft Poll 1 wording of 26 Nov; Q2–5 of the background still to review |
-| Group classifier | `profiling.py` → `infer_group()` | Gustavo | Hand-made placeholder rule on b1–b10 (`placeholder-v2`) |
+| Group classifier | `profiling.py` + `model.json` | Gustavo | Decision tree trained on Poll 1 (`tree-20261206-n150`, 5 statements, CV accuracy 40%). To retrain, replace `model.json` only |
 | Storage backend | `storage.py` | José | CSV backend works; Supabase/Sheet to add |
 | Public link for the share button | env `RB_PUBLIC_URL` or `st.secrets["public_url"]` | José | Placeholder `example.org` |
 

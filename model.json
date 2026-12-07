@@ -1,0 +1,64 @@
+{
+  "version": "tree-20261206-n150",
+  "kind": "tree",
+  "cv_balanced_accuracy": 0.4023,
+  "questions": [
+    "prove_100_safe",
+    "innovation_first",
+    "restrict_low_visibility",
+    "drivers_spot_limits",
+    "warnings_enough"
+  ],
+  "questions_text": {
+    "prove_100_safe": "Manufacturers should prove that an automated driving system is 100% safe before it is deployed widely.",
+    "innovation_first": "Innovation in automated driving is worth some additional uncertainty about safety.",
+    "restrict_low_visibility": "Automated driving systems should restrict their operation when visibility is poor.",
+    "drivers_spot_limits": "Drivers can reliably recognise when an automated driving system is reaching its limits.",
+    "warnings_enough": "Clear driver warnings are sufficient to manage most risks associated with supervised automation."
+  },
+  "tree": {
+    "question": "prove_100_safe",
+    "threshold": 3.5,
+    "le": {
+      "question": "warnings_enough",
+      "threshold": 3.5,
+      "le": {
+        "question": "prove_100_safe",
+        "threshold": 2.5,
+        "le": {
+          "group": "engineer"
+        },
+        "gt": {
+          "group": "pedestrian_cyclist"
+        }
+      },
+      "gt": {
+        "question": "drivers_spot_limits",
+        "threshold": 2.5,
+        "le": {
+          "group": "engineer"
+        },
+        "gt": {
+          "group": "driver"
+        }
+      }
+    },
+    "gt": {
+      "question": "prove_100_safe",
+      "threshold": 4.5,
+      "le": {
+        "question": "warnings_enough",
+        "threshold": 3.5,
+        "le": {
+          "group": "regulator"
+        },
+        "gt": {
+          "group": "driver"
+        }
+      },
+      "gt": {
+        "group": "pedestrian_cyclist"
+      }
+    }
+  }
+}
